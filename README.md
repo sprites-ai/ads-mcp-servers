@@ -274,6 +274,12 @@ Amazon ads in its ads library, but cannot run them.
 **How much does it cost?**
 It is included in every Sprites plan, and every plan starts with a short trial. See sprites.ai for current plans.
 
+## More ways to use Sprites
+
+- **Claude Code plugin:** [sprites-ai/claude-plugins](https://github.com/sprites-ai/claude-plugins) (`/plugin marketplace add sprites-ai/claude-plugins`)
+- **Gemini CLI extension:** `gemini extensions install https://github.com/sprites-ai/ads-mcp-servers`
+- **n8n templates:** [sprites-ai/n8n-workflows](https://github.com/sprites-ai/n8n-workflows): weekly ad brief to Slack, daily wasted-spend email, competitor ad watch, ads chat agent
+
 ## Maintained by Sprites
 
 Built and run by [Sprites](https://www.sprites.ai). Setup guides for every client: [sprites.ai/mcp](https://www.sprites.ai/mcp).
