@@ -12,3 +12,5 @@
 /.mcpbignore
 /.gitignore
 /package-lock.json
+/assets/
+/llms-install.md
