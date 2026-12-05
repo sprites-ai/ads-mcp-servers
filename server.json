@@ -1,10 +1,16 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "ai.sprites/sprites",
-  "title": "Sprites",
-  "description": "Ads, SEO and analytics for AI agents: Google, Meta, LinkedIn, TikTok, Reddit, GA4, Shopify.",
-  "version": "1.0.0",
+  "name": "ai.sprites/ads",
+  "title": "Sprites Ads",
+  "description": "One hosted MCP for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple ads, with approvals.",
+  "version": "1.1.0",
   "websiteUrl": "https://www.sprites.ai/mcp",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.sprites.ai/mcp"
+    }
+  ],
   "repository": {
     "url": "https://github.com/sprites-ai/ads-mcp-servers",
     "source": "github"
@@ -18,10 +24,15 @@
       ]
     }
   ],
-  "remotes": [
+  "packages": [
     {
-      "type": "streamable-http",
-      "url": "https://mcp.sprites.ai/mcp"
+      "registryType": "mcpb",
+      "identifier": "https://github.com/sprites-ai/ads-mcp-servers/releases/download/v1.1.0/ads-mcp-servers-1.1.0.mcpb",
+      "version": "1.1.0",
+      "fileSha256": "7f41377d1d9fe3cdcdb4cc4b952db2d63762151216c26c816e495cca5aba671a",
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }

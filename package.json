@@ -1,0 +1,31 @@
+{
+  "name": "ads-mcp-servers",
+  "version": "1.1.0",
+  "private": true,
+  "description": "One hosted MCP for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple ads, with approvals.",
+  "homepage": "https://www.sprites.ai/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sprites-ai/ads-mcp-servers.git"
+  },
+  "license": "MIT",
+  "author": "Sprites (https://www.sprites.ai)",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "sprites"
+  ],
+  "bin": {
+    "ads-mcp-servers": "bin/server.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mcp-remote": "0.16.7"
+  }
+}
