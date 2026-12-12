@@ -214,6 +214,20 @@ Run **Auth** above the entry, sign in, then switch Copilot Chat to **Agent** mod
 
 Restart the CLI; the first call opens the sign-in. Check with `gemini mcp list`.
 
+### Agent platforms (Zapier, Gumloop, Lindy, Relevance AI, Dust, Notion, ClickUp)
+
+Each of these adds a remote MCP server by URL. Use `https://mcp.sprites.ai/mcp` and sign in to Sprites when the OAuth window opens.
+
+| Platform | Where to add it |
+|---|---|
+| Zapier | MCP Client app, add a server with the URL and turn on OAuth ([Zapier help](https://help.zapier.com/hc/en-us/articles/38777069364109)) |
+| Gumloop | Settings > Credentials > Custom > Add MCP Server ([Gumloop docs](https://docs.gumloop.com/nodes/mcp/custom_mcp_servers)) |
+| Lindy | Integrations > + Add > MCP, paste the URL ([Lindy docs](https://docs.lindy.ai/integrations/mcp)) |
+| Relevance AI | MCP > Connect my own, URL and label, Streamable HTTP ([Relevance docs](https://relevanceai.com/docs/integrations/mcp/mcp-client)) |
+| Dust | Spaces > Tools > Add MCP server ([Dust docs](https://docs.dust.tt/docs/remote-mcp-server)) |
+| Notion AI | Settings > Notion AI > AI connectors (Business and Enterprise; an admin enables it) ([Notion help](https://www.notion.com/en-gb/help/mcp-connections-for-custom-agents)) |
+| ClickUp | App Center > MCP Servers > Add Custom MCP Server ([ClickUp help](https://help.clickup.com/hc/en-us/articles/38503227973655)) |
+
 ### Other clients
 
 | Client | How |
