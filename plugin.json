@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sprites-ads",
+  "version": "1.2.0",
+  "description": "Run Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads from your agent through the hosted Sprites MCP server: performance analysis, wasted-spend audits, competitor ad research, LinkedIn forecasts and campaign launches. Every change is proposed for your approval before it runs.",
+  "author": {
+    "name": "Sprites",
+    "url": "https://www.sprites.ai"
+  },
+  "homepage": "https://www.sprites.ai/mcp",
+  "repository": "https://github.com/sprites-ai/ads-mcp-servers",
+  "license": "MIT",
+  "keywords": ["advertising", "google-ads", "meta-ads", "linkedin-ads", "marketing", "mcp"]
+}
