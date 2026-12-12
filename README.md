@@ -259,6 +259,22 @@ Task tools take `goal`, `title`, `channel` and `today`. `channel` is one of `goo
 visibility), `social`, `shopify`, `gbp`, `all` (two or more together) or `unknown` (Sprites resolves it; Apple
 Ads requests use this).
 
+## Agent skills
+
+Ready-made skills in [`skills/`](skills) (Agent Skills format) for Claude Code, Codex, OpenClaw and any client that loads `SKILL.md`. Each one runs through the Sprites MCP server.
+
+| Skill | What it does |
+|---|---|
+| [`sprites-ads`](skills/sprites-ads) | Connect the server and pick the right tool |
+| [`google-ads-wasted-spend-audit`](skills/google-ads-wasted-spend-audit) | Cut wasted Google Ads spend, queue negatives and budget moves |
+| [`meta-ads-creative-fatigue`](skills/meta-ads-creative-fatigue) | Find fatigued Meta ads and draft replacements |
+| [`weekly-ads-report`](skills/weekly-ads-report) | Cross-channel weekly report, optionally scheduled |
+| [`competitor-ad-research`](skills/competitor-ad-research) | A competitor's live ads turned into test ideas |
+| [`linkedin-ads-forecast`](skills/linkedin-ads-forecast) | LinkedIn's own forecast before you spend |
+| [`launch-search-campaign`](skills/launch-search-campaign) | Keyword research to a Google search campaign |
+
+Install with `npx skills add sprites-ai/ads-mcp-servers`, or copy a folder into your client's skills directory.
+
 ## FAQ
 
 **Which agents does it work with?**
