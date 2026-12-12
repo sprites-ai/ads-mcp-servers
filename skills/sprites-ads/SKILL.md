@@ -2,24 +2,6 @@
 name: sprites-ads
 description: "Run paid ads from your agent with Sprites: analyze performance, research competitors and keywords, and propose approved changes across Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads, GA4, Search Console and Shopify, through the hosted Sprites MCP server."
 homepage: https://www.sprites.ai/mcp
-metadata:
-  {
-    "openclaw":
-      {
-        "emoji": "📣",
-        "requires": { "bins": ["mcporter"] },
-        "install":
-          [
-            {
-              "id": "node",
-              "kind": "node",
-              "package": "mcporter",
-              "bins": ["mcporter"],
-              "label": "Install mcporter (node)",
-            },
-          ],
-      },
-  }
 ---
 
 # Sprites ads
