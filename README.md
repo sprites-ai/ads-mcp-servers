@@ -10,6 +10,8 @@ client, with every change approved by you first.
 
 **Server URL:** `https://mcp.sprites.ai/mcp` · streamable HTTP · OAuth sign-in · 6 read tools · 14 write tools
 
+[![Add to Kiro](https://kiro.dev/images/add-to-kiro.svg)](https://kiro.dev/launch/mcp/add?name=sprites&config=%7B%22url%22%3A%22https%3A%2F%2Fmcp.sprites.ai%2Fmcp%22%2C%22disabled%22%3Afalse%2C%22autoApprove%22%3A%5B%5D%7D)
+
 > The server is hosted by [Sprites](https://www.sprites.ai) at `https://mcp.sprites.ai/mcp`. This repository holds
 > its documentation, client configs, MCP Registry metadata and a small local launcher (`bin/server.js`) for
 > clients that only run local stdio servers.
@@ -284,5 +286,7 @@ It is included in every Sprites plan, and every plan starts with a short trial. 
 
 Built and run by [Sprites](https://www.sprites.ai). Setup guides for every client: [sprites.ai/mcp](https://www.sprites.ai/mcp).
 Every account Sprites connects to: [sprites.ai/integrations](https://www.sprites.ai/integrations).
+
+Support: [contact@sprites.ai](mailto:contact@sprites.ai) · Privacy policy: [sprites.ai/privacy-policy](https://www.sprites.ai/privacy-policy)
 
 Licensed under the [MIT License](LICENSE). The license covers the documentation and configuration files in this repository.
